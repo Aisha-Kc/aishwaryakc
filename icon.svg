@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="a" gradientUnits="userSpaceOnUse" x1="52" y1="0" x2="204" y2="0">
+      <stop offset="0" stop-color="#7fdcc6"/><stop offset=".55" stop-color="#2f9a87"/><stop offset="1" stop-color="#14524f"/>
+    </linearGradient>
+    <clipPath id="c"><rect x="0" y="0" width="256" height="196"/></clipPath>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="#f4f7f5"/>
+  <polyline clip-path="url(#c)" points="48,232 128,70 208,232" fill="none" stroke="url(#a)" stroke-width="42" stroke-linejoin="round"/>
+</svg>
