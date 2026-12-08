@@ -124,7 +124,7 @@ roles.forEach((r, i) => {
   b.className = "role-btn";
   b.type = "button";
   b.innerHTML = `<span class="num">${pad(roles.length - i)}</span><span><strong>${r.short}</strong><small>${r.years}</small></span>`;
-  b.addEventListener("click", () => showRole(i));
+  b.addEventListener("click", () => { showRole(i); b.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "center" }); });
   list.appendChild(b);
 });
 showRole(0);
