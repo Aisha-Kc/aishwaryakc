@@ -282,7 +282,7 @@ a.contact-card:hover { border-color: var(--border-hover); transform: translateY(
 .soc:hover::before, .soc:focus-visible::before { opacity: 1; transform: scale(1); }
 .soc:hover svg, .soc:focus-visible svg { transform: scale(1.1); }
 .soc:hover::after, .soc:focus-visible::after { opacity: 1; transform: translate(-50%, 0); }
-.soc-tiktok:hover svg, .soc-tiktok:focus-visible svg { filter: drop-shadow(-1.2px -1px 0 #25f4ee) drop-shadow(1.2px 1px 0 #fe2c55); }
+.soc.soc-tiktok:hover svg, .soc.soc-tiktok:focus-visible svg { filter: drop-shadow(-1.2px -1px 0 #25f4ee) drop-shadow(1.2px 1px 0 #fe2c55); }
 .soc-row.small .soc { width: 36px; height: 36px; border-radius: 10px; }
 .soc-row.small .soc svg { width: 16px; height: 16px; }
 .hero-social { display: flex; align-items: center; gap: 16px; margin-top: 30px; padding-top: 24px; border-top: 1px solid var(--border); max-width: 460px; }
