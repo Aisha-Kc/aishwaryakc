@@ -3,7 +3,7 @@ document.documentElement.classList.add("js");
 const roles = [
   {
     badge: "AIC", title: "Application & GS Officer – Australia & New Zealand", company: "AIC International Consultancy",
-    short: "AIC International", start: "2026-01-02", end: null, focus: "Visas, GS & SOP · Australia & New Zealand",
+    short: "AIC International", start: "2026-01-02", end: null, focus: "Student visa, GS & SOP · Australia & New Zealand",
     summary: "Handling student visa applications for Australia and New Zealand from initial preparation through to lodgement, including GS statements and SOPs.",
     impact: [
       "Handle student visa applications from initial preparation through visa lodgement for both Australia and New Zealand.",

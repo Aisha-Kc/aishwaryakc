@@ -15,14 +15,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=12">
+<link rel="stylesheet" href="styles.css?v=14">
 <script>
   (function(){try{var t=localStorage.getItem("theme")}catch(e){}if(t==='light'){document.documentElement.classList.replace('dark','light')}})();
 </script>
 <style>
   body { min-height: 100vh; display: flex; flex-direction: column; overflow-x: hidden; }
   .nf-head { display: flex; align-items: center; justify-content: space-between; padding: 26px 0; }
-  .nf-head .logo-img { height: 32px; }
   .theme-pill { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 999px; font: 500 .82rem Poppins, sans-serif; color: var(--text-primary); background: var(--bg-card); border: 1px solid var(--border); cursor: pointer; transition: border-color .2s, transform .2s; }
   .theme-pill:hover { border-color: var(--border-hover); transform: translateY(-2px); }
   .theme-pill svg { width: 16px; height: 16px; }
@@ -153,9 +152,8 @@
 <div class="grid-bg" style="position:fixed;z-index:-1"></div>
 
 <header class="container nf-head">
-  <a href="index.html" aria-label="Go to Aishwarya K.C. homepage">
-    <img class="logo-img logo-for-dark" src="images/logo/logo-dark.svg" alt="Aishwarya K.C." width="720" height="180">
-    <img class="logo-img logo-for-light" src="images/logo/logo-light.svg" alt="Aishwarya K.C." width="720" height="180">
+  <a class="logo" href="index.html" aria-label="Go to Aishwarya K.C. homepage">
+    <img class="logo-badge" src="icon.svg" alt="" width="34" height="34"><span class="logo-text">Aishwarya <em>K.C.</em></span>
   </a>
   <button class="theme-pill" id="themeToggle" type="button">
     <span class="t-dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span>
