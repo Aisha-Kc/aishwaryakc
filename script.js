@@ -2,27 +2,28 @@ document.documentElement.classList.add("js");
 // Roles shown in the Experience section (newest first)
 const roles = [
   {
-    badge: "AIC", title: "Application Officer – Australia & New Zealand", company: "AIC International Consultancy",
-    short: "AIC International", start: "2026-01-01", end: null, focus: "Australia & New Zealand",
-    summary: "Supporting students who plan to study in Australia and New Zealand, from first enquiry through admission and visa application.",
+    badge: "AIC", title: "Application & GS Officer – Australia & New Zealand", company: "AIC International Consultancy",
+    short: "AIC International", start: "2026-01-02", end: null, focus: "Visas, GS & SOP · Australia & New Zealand",
+    summary: "Handling student visa applications for Australia and New Zealand from initial preparation through to lodgement, including GS statements and SOPs.",
     impact: [
-      "Advise students on courses, institutions, admissions and application procedures for Australia and New Zealand.",
-      "Review academic, financial and supporting documents for student visa applications.",
-      "Coordinate with students and partner institutions on application requirements and progress.",
-      "Guide students on documentation, deadlines and interview preparation.",
-      "Maintain accurate student records and follow up on outstanding application requirements."
+      "Handle student visa applications from initial preparation through visa lodgement for both Australia and New Zealand.",
+      "Prepare Genuine Student (GS) statements for Australia and Statements of Purpose (SOPs) for New Zealand.",
+      "Review academic, financial and supporting documentation for accuracy and completeness.",
+      "Support senior team members in visa processing and lodgement.",
+      "Assist students with admissions enquiries, application requirements and progress updates.",
+      "Coordinate with students and partner institutions, track deadlines and maintain accurate records."
     ]
   },
   {
     badge: "ICS", title: "Application Officer – Australia", company: "Innovative Creation Services Pvt. Ltd.",
     short: "Innovative Creation Services", start: "2023-12-01", end: "2025-11-28", focus: "Australia",
-    summary: "Managed the student application and documentation process for Australian institutions.",
+    summary: "Managed student applications and document preparation for the Australian visa process.",
     impact: [
-      "Managed student applications and reviewed documents for accuracy and compliance with Australian requirements.",
-      "Coordinated with students and partner institutions to keep applications moving smoothly.",
-      "Communicated documentation requirements, status updates and deadlines to students.",
-      "Maintained well-organised records, prepared status reports for management and resolved documentation issues.",
-      "Ran mock interviews and gave detailed feedback to strengthen student preparedness."
+      "Supported the preparation and finalisation of student documents for the Australian visa application process.",
+      "Coordinated with students and partner institutions to ensure smooth application processing.",
+      "Communicated documentation requirements, application updates and deadlines to students.",
+      "Maintained accurate records, prepared reports and resolved documentation issues.",
+      "Conducted mock interviews and provided feedback to improve student preparedness."
     ]
   },
   {
